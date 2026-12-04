@@ -7,8 +7,8 @@ INTERVAL = 120        # seconds (2 minute)
 RUN_MINUTES = 345     # ek run lagbhag 5 ghante 45 minute chalta hai
 
 # Sirf khaas city/university chahiye to likho, jaise ["ROMA", "MILANO"]
-# Sab ka alert chahiye to khali rakho: FILTER = []
-FILTER = []
+# Sab ka alert chahiye to khali rakho: FILTER = ["CENT@CASA"]
+FILTER = ["CENT@CASA"]
 
 def send(msg):
     try:
