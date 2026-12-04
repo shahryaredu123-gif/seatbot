@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python seat_alert.py
+      - run: python -u seat_alert.py
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
